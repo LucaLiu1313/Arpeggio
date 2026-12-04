@@ -1,0 +1,16 @@
+torch>=2.4,<2.11
+torchaudio>=2.4,<2.11
+torchtune>=0.2.0
+transformers==4.57.0
+safetensors>=0.4.0
+vector-quantize-pytorch==1.27.15
+tqdm>=4.67.1
+numpy
+pyyaml
+sentencepiece
+
+# Experiment tracking (optional)
+# swanlab
+
+# TensorBoard (optional, used for local logging)
+tensorboard

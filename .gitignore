@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.wav
+*.pt
+*.pth
+*.ckpt
+*.checkpoint
+*.safetensors
+swanlog/
+tensorboard_logs/
+logs/
